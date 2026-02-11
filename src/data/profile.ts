@@ -86,6 +86,27 @@ export const profile: Profile = {
   linkedin: 'https://www.linkedin.com/in/ppranavi/',
 };
 
+export const certifications: Certification[] = [
+  {
+    id: 'cert-1',
+    name: 'AWS Certified Data Engineer – Associate',
+    issuer: 'Amazon Web Services',
+    date: '2023',
+  },
+  {
+    id: 'cert-2',
+    name: 'Microsoft Certified: Azure Data Engineer Associate',
+    issuer: 'Microsoft',
+    date: '2023',
+  },
+  {
+    id: 'cert-3',
+    name: 'Oracle Analytics Cloud 2025 Professional',
+    issuer: 'Oracle',
+    date: '2025',
+  },
+];
+
 /* ================= EXPERIENCE ================= */
 
 export const experiences: Experience[] = [

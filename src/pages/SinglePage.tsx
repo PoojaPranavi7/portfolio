@@ -6,7 +6,6 @@ import ExperienceCard from '../components/content/ExperienceCard';
 import EducationCard from '../components/content/EducationCard';
 import SkillGroup from '../components/content/SkillGroup';
 import ProjectGrid from '../components/content/ProjectGrid';
-import Card from '../components/ui/Card';
 import Button from '../components/ui/Button';
 import Chip from '../components/ui/Chip';
 import Input from '../components/ui/Input';
