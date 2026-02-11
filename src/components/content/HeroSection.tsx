@@ -52,7 +52,7 @@ export default function HeroSection() {
           </p>
 
           <div className={styles.imageWrapper}>
-            <img src="/profile.jpeg" alt="Rohit Kumar" className={styles.image} />
+            <img src="/profile.jpg" alt="Pooja Pranavi" className={styles.image} />
             <div className={styles.imageRing} />
           </div>
 

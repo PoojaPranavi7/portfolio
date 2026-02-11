@@ -89,7 +89,7 @@ export default function SinglePage() {
         <Container>
           <SectionHeader
             title="About Me"
-            subtitle="Passionate about building robust, scalable software solutions that solve real-world problems."
+            subtitle="Passionate about building scalable distributed systems, modern lakehouse architectures, and production-grade data pipelines that drive intelligent, data-driven innovation."
           />
           <div className={styles.aboutContent}>
             <div className={styles.aboutText}>
@@ -242,7 +242,7 @@ export default function SinglePage() {
         <Container>
           <SectionHeader
             title="Professional Experience"
-            subtitle="A track record of delivering full-stack solutions with measurable impact."
+            subtitle="Driving scalable data engineering initiatives with measurable business impact."
           />
           <div className={styles.experienceGrid}>
             {experiences.map((exp, i) => (
@@ -342,7 +342,7 @@ export default function SinglePage() {
           {/* Header added here */}
           <SectionHeader
             title="Get In Touch"
-            subtitle="Open to Full-Stack, Frontend, Backend, DevOps, and Cloud Engineering opportunities. If you're building scalable systems, crafting seamless user experiences, or modernizing platforms through automation and cloud-native architecture, I'd welcome the conversation."
+            subtitle="Open to Data Engineering, Analytics Engineering, and Cloud Data Platform opportunities. If you're building scalable data pipelines, designing modern lakehouse architectures, enabling machine learning workflows, or transforming raw data into reliable, analytics-ready systems, I’d welcome the conversation."
           />
 
           <div className={styles.contactContainer}>

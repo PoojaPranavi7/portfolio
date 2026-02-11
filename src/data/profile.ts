@@ -174,6 +174,24 @@ export const experiences: Experience[] = [
       'Power BI',
     ],
   },
+  {
+    id: 'exp-3',
+    company: 'Dreams Media Solutions',
+    role: 'Analytics Engineer',
+    type: 'Consultant',
+    startDate: 'Jul 2021',
+    endDate: 'Mar 2022',
+    location: 'Remote',
+    description:
+        'Built SQL-driven analytics datasets and dashboards for marketing and engagement reporting, using Python/R for analysis and automation to reduce manual reporting effort.',
+    highlights: [
+      'Built SQL-driven analytical datasets and reporting marts supporting marketing and customer engagement analytics.',
+      'Developed interactive Tableau and Excel dashboards to visualize customer behavior and campaign performance trends, reducing manual reporting workload by 25%.',
+      'Implemented data transformation logic using Python and Jupyter notebooks to clean and standardize transactional datasets.',
+      'Performed exploratory data analysis using R and SQL to identify revenue trends and anomaly patterns supporting campaign optimization.',
+    ],
+    technologies: ['SQL', 'Tableau', 'Excel', 'Python', 'Jupyter', 'R'],
+  },
 ];
 
 /* ================= PROJECTS ================= */
