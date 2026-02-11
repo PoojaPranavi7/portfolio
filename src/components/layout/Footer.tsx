@@ -10,8 +10,8 @@ export default function Footer() {
         <RevealOnScroll animation="fade-up">
           <div className={styles.content}>
             <div className={styles.info}>
-              <p className={styles.name}>Rohit Kumar</p>
-              <p className={styles.text}>Building software that makes a difference.</p>
+              <p className={styles.name}>Pooja Pranavi Nalamothu</p>
+              <p className={styles.text}>Building resilient data infrastructure that transforms data into business value.</p>
             </div>
 
             <div className={styles.links}>
@@ -35,7 +35,7 @@ export default function Footer() {
 
           <div className={styles.bottom}>
             <p className={styles.copyright}>
-              © {new Date().getFullYear()} Rohit Kumar. All rights reserved.
+              © {new Date().getFullYear()} Pooja Pranavi. All rights reserved.
             </p>
           </div>
         </RevealOnScroll>
