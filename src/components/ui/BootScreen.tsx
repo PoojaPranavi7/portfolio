@@ -61,7 +61,7 @@ export default function BootScreen({ onComplete }: { onComplete: () => void }) {
         </p>
 
         {/* Subtle attribution */}
-        <p className={styles.author}>— Rohit Kumar Chintamani</p>
+        <p className={styles.author}>— Pooja Pranavi Nalamothu</p>
       </div>
     </div>
   );
